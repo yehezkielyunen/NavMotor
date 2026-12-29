@@ -1,0 +1,24 @@
+name: NavMotor
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  NavMotor:
+    type: application
+    platform: iOS
+    sources: [NavMotorApp.swift]
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSLocationWhenInUseUsageDescription: Lokasi dipakai untuk navigasi.
+        NSAppleMusicUsageDescription: Untuk mengontrol musik.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pribadi.navmotor
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
